@@ -37,7 +37,7 @@ and install rasi parser by running
 use {
   'Fymyte/rasi.vim',
   ft = { 'rasi' },
-  run = 'TSInstall rasi',
+  run = ':TSInstall rasi',
   requires = { 'nvim-treesitter/nvim-treesitter' },
 }
 ```
